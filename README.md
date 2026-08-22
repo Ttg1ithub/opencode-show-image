@@ -13,6 +13,16 @@ An OpenCode custom tool that displays images (local path or remote URL) in the c
 - 注册表持久化：重启 opencode 后历史图片 URL 仍可访问
 - 支持格式：png / jpg / jpeg / gif / webp / svg / bmp / avif / ico
 
+## 与其他方案对比 / Compared to alternatives
+
+| 项目 | 方向 | 说明 |
+|---|---|---|
+| `rezrov/opencode-image` | 终端内渲染（TUI） | 需图形终端，Python 实现，仅 CLI 场景 |
+| `@sami7786/opencode-image-proxy` | 让模型看图（vision proxy） | 已归档，方向相反 |
+| opencode #9539（官方进行中） | 工具返回图片附件 | 官方原生方案，尚未发布 |
+
+本工具展示对象是**用户**（对话流内嵌展示），不依赖视觉模型、不依赖终端能力，桌面版 / 网页版通用。即使官方后续支持工具附件，本工具仍是无模型依赖的最简方案。
+
 ## 安装 / Installation
 
 本工具依赖两个文件，需分别放置：
